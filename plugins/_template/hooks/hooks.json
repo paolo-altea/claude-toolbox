@@ -1,0 +1,16 @@
+{
+  "$schema": "https://claude.ai/schemas/hooks.json",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'File scritto: esempio di hook PostToolUse'"
+          }
+        ]
+      }
+    ]
+  }
+}

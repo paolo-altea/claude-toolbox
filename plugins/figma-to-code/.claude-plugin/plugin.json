@@ -1,0 +1,9 @@
+{
+  "name": "figma-to-code",
+  "version": "1.0.0",
+  "description": "Converti design Figma in codice HTML/SCSS/JS production-ready",
+  "author": "Team",
+  "skills": ["./skills/"],
+  "agents": ["./agents/"],
+  "commands": ["./commands/"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "claude-toolbox",
+  "version": "1.0.0",
+  "description": "Plugin e strumenti condivisi per il team",
+  "owner": {
+    "name": "Team",
+    "email": "team@example.com"
+  },
+  "plugins": [
+    {
+      "name": "_template",
+      "source": "./plugins/_template",
+      "description": "Template per creare nuovi plugin",
+      "version": "1.0.0"
+    },
+    {
+      "name": "figma-to-code",
+      "source": "./plugins/figma-to-code",
+      "description": "Converti design Figma in codice HTML/SCSS/JS production-ready",
+      "version": "1.0.0"
+    }
+  ]
+}

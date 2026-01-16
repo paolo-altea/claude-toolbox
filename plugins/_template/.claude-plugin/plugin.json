@@ -1,0 +1,10 @@
+{
+  "name": "_template",
+  "version": "1.0.0",
+  "description": "Template per creare nuovi plugin",
+  "author": "Team",
+  "commands": ["./commands/"],
+  "skills": ["./skills/"],
+  "agents": ["./agents/"],
+  "hooks": "./hooks/hooks.json"
+}
