@@ -25,6 +25,7 @@ Plugin e strumenti condivisi per Claude Code.
 | Plugin | Descrizione |
 |--------|-------------|
 | [figma-to-code](./plugins/figma-to-code/) | Converti design Figma in codice HTML/SCSS/JS production-ready |
+| [toolbox-updater](./plugins/toolbox-updater/) | Notifica automatica quando ci sono aggiornamenti per i plugin |
 
 ## Creare un nuovo plugin
 
@@ -52,12 +53,14 @@ claude-toolbox/
 │   └── marketplace.json      # Manifest principale
 ├── plugins/
 │   ├── _template/            # Template per nuovi plugin
-│   └── figma-to-code/        # Plugin reale
+│   ├── figma-to-code/        # Conversione Figma → codice
+│   │   ├── .claude-plugin/
+│   │   ├── commands/
+│   │   ├── skills/
+│   │   └── agents/
+│   └── toolbox-updater/      # Notifiche aggiornamenti
 │       ├── .claude-plugin/
-│       │   └── plugin.json
-│       ├── commands/
-│       ├── skills/
-│       └── agents/
+│       └── hooks/
 └── README.md
 ```
 

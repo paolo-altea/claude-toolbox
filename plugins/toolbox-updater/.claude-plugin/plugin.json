@@ -1,0 +1,7 @@
+{
+  "name": "toolbox-updater",
+  "version": "1.0.0",
+  "description": "Notifica automatica quando ci sono aggiornamenti disponibili per i plugin del marketplace",
+  "author": "paolo-altea",
+  "hooks": "./hooks/hooks.json"
+}

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/check-updates.sh"
+          }
+        ],
+        "stopOnFailure": true
+      }
+    ]
+  }
+}

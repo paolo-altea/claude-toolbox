@@ -11,6 +11,12 @@
       "source": "./plugins/figma-to-code",
       "description": "Converti design Figma in codice HTML/SCSS/JS production-ready",
       "version": "1.0.0"
+    },
+    {
+      "name": "toolbox-updater",
+      "source": "./plugins/toolbox-updater",
+      "description": "Notifica automatica quando ci sono aggiornamenti per i plugin del marketplace",
+      "version": "1.0.0"
     }
   ]
 }
