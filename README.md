@@ -7,7 +7,7 @@ Plugin e strumenti condivisi per Claude Code.
 ### 1. Aggiungi il marketplace
 
 ```bash
-/plugin marketplace add YOUR-ORG/claude-toolbox
+/plugin marketplace add paolo-altea/claude-toolbox
 ```
 
 ### 2. Installa i plugin
@@ -17,7 +17,31 @@ Plugin e strumenti condivisi per Claude Code.
 /plugin marketplace list claude-toolbox
 
 # Installa un plugin
-/plugin install PLUGIN-NAME@claude-toolbox
+/plugin install figma-to-code@claude-toolbox
+```
+
+## Plugin disponibili
+
+| Plugin | Descrizione |
+|--------|-------------|
+| [figma-to-code](./plugins/figma-to-code/) | Converti design Figma in codice HTML/SCSS/JS production-ready |
+
+## Creare un nuovo plugin
+
+Usa `plugins/_template/` come base per creare nuovi plugin:
+
+```bash
+# 1. Copia il template
+cp -r plugins/_template plugins/mio-plugin
+
+# 2. Modifica plugin.json con nome e descrizione
+
+# 3. Aggiungi i tuoi componenti (commands, skills, agents, hooks)
+
+# 4. Registra il plugin in .claude-plugin/marketplace.json
+
+# 5. Testa localmente
+claude --plugin-dir ./plugins/mio-plugin
 ```
 
 ## Struttura
@@ -27,35 +51,19 @@ claude-toolbox/
 ├── .claude-plugin/
 │   └── marketplace.json      # Manifest principale
 ├── plugins/
-│   └── nome-plugin/          # Ogni plugin in una cartella
+│   ├── _template/            # Template per nuovi plugin
+│   └── figma-to-code/        # Plugin reale
 │       ├── .claude-plugin/
-│       │   └── plugin.json   # Manifest del plugin
-│       ├── commands/         # Slash commands
-│       ├── skills/           # Skills contestuali
-│       ├── agents/           # Agenti specializzati
-│       └── hooks/            # Event handlers
+│       │   └── plugin.json
+│       ├── commands/
+│       ├── skills/
+│       └── agents/
 └── README.md
 ```
-
-## Creare un nuovo plugin
-
-1. Crea cartella in `plugins/nome-plugin/`
-2. Aggiungi `.claude-plugin/plugin.json`
-3. Aggiungi i componenti (commands, skills, etc.)
-4. Registra in `marketplace.json`
-
-Vedi `plugins/_template/` per un esempio.
-
-## Plugin disponibili
-
-| Plugin | Descrizione |
-|--------|-------------|
-| figma-to-code | Converti design Figma in codice HTML/SCSS/JS |
-| _template | Template per nuovi plugin |
 
 ## Contribuire
 
 1. Crea branch per il tuo plugin
-2. Segui la struttura in `_template`
+2. Copia `_template` e personalizza
 3. Testa con `claude --plugin-dir ./plugins/tuo-plugin`
 4. Apri PR
