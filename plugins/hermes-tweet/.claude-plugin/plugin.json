@@ -1,0 +1,10 @@
+{
+  "name": "hermes-tweet",
+  "version": "0.1.6",
+  "description": "Workflow read-first per ricerca e automazione X/Twitter con azioni approvate",
+  "author": {
+    "name": "Xquik",
+    "url": "https://github.com/Xquik-dev"
+  },
+  "skills": ["./skills/"]
+}
