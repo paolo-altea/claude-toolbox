@@ -13,6 +13,12 @@
       "version": "1.0.0"
     },
     {
+      "name": "hermes-tweet",
+      "source": "./plugins/hermes-tweet",
+      "description": "Workflow read-first per ricerca e automazione X/Twitter con azioni approvate",
+      "version": "0.1.6"
+    },
+    {
       "name": "toolbox-updater",
       "source": "./plugins/toolbox-updater",
       "description": "Notifica automatica quando ci sono aggiornamenti per i plugin del marketplace",

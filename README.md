@@ -25,6 +25,7 @@ Plugin e strumenti condivisi per Claude Code.
 | Plugin | Descrizione |
 |--------|-------------|
 | [figma-to-code](./plugins/figma-to-code/) | Converti design Figma in codice HTML/SCSS/JS production-ready |
+| [hermes-tweet](./plugins/hermes-tweet/) | Workflow read-first per ricerca e automazione X/Twitter con azioni approvate |
 | [toolbox-updater](./plugins/toolbox-updater/) | Notifica automatica quando ci sono aggiornamenti per i plugin |
 
 ## Creare un nuovo plugin
