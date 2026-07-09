@@ -26,6 +26,7 @@ Plugin e strumenti condivisi per Claude Code.
 |--------|-------------|
 | [figma-to-code](./plugins/figma-to-code/) | Converti design Figma in codice HTML/SCSS/JS production-ready |
 | [toolbox-updater](./plugins/toolbox-updater/) | Notifica automatica quando ci sono aggiornamenti per i plugin |
+| [xquik](./plugins/xquik/) | Pianifica workflow Xquik API e MCP remoto per dati X, monitor, ricerca e webhook |
 
 ## Creare un nuovo plugin
 

@@ -1,0 +1,9 @@
+{
+  "name": "xquik",
+  "version": "1.0.0",
+  "description": "Pianifica workflow Xquik API e MCP remoto per dati X, monitor, ricerca e webhook",
+  "author": {
+    "name": "Xquik"
+  },
+  "skills": ["./skills/"]
+}
